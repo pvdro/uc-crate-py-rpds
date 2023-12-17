@@ -16,6 +16,10 @@
   :alt: Build status
   :target: https://github.com/crate-py/rpds/actions?query=workflow%3ACI
 
+.. |ReadTheDocs| image:: https://readthedocs.org/projects/referencing/badge/?version=stable&style=flat
+   :alt: ReadTheDocs status
+   :target: https://referencing.readthedocs.io/en/stable/
+
 
 Python bindings to the `Rust rpds crate <https://docs.rs/rpds/>`_ for persistent data structures.
 
